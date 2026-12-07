@@ -2,6 +2,8 @@
 
 A small video editor written in Rust. It runs on Linux and is light enough for an old laptop.
 
+![Flicker with two clips on the timeline](docs/screenshot.png)
+
 ## What it does
 
 - Timeline with video, picture, sound and text tracks
